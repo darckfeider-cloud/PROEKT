@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>DARCK CODE LAW — Закон честного программирования</title>
+  <style>
+    :root{--bg:#090909;--panel:#111;--line:#292929;--red:#ff3038;--muted:#a5a5a5;--white:#f4f4f4}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 50% -15%,#351014 0,transparent 42%),var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1060px,calc(100% - 36px));margin:auto}
+    header{padding:22px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:#090909eF;backdrop-filter:blur(12px);z-index:5}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:15px}
+    .brand{font-weight:900;letter-spacing:2px}.brand span{color:var(--red)}
+    nav{display:flex;gap:22px;font-size:13px;color:#c7c7c7}
+    nav a:hover{color:var(--red)}
+    .hero{padding:90px 0 70px;text-align:center}
+    .tag{display:inline-block;border:1px solid #6d2428;color:#ff7379;padding:6px 12px;border-radius:4px;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+    h1{font-size:clamp(42px,8vw,82px);line-height:.98;letter-spacing:-3px;margin:24px 0 18px;font-weight:950}
+    h1 span{color:var(--red);text-shadow:0 0 30px #ff303844}
+    .lead{max-width:680px;margin:0 auto;color:#b9b9b9;font-size:17px}
+    .stamp{margin:34px auto 0;width:118px;height:118px;border:3px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red);font-weight:900;letter-spacing:2px;transform:rotate(-12deg);box-shadow:0 0 30px #ff303822}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:12px 19px;border:1px solid var(--red);border-radius:5px;font-weight:800;font-size:13px;transition:.2s}
+    .btn.primary{background:var(--red);color:white}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px #ff303833}
+    section{padding:56px 0}
+    .eyebrow{color:var(--red);font-size:11px;letter-spacing:2px;font-weight:900;text-transform:uppercase}
+    h2{font-size:clamp(28px,5vw,43px);line-height:1.1;margin:10px 0 15px;letter-spacing:-1px}
+    .intro{color:var(--muted);max-width:700px}
+    .preamble{margin-top:28px;padding:25px;border:1px solid var(--line);background:linear-gradient(130deg,#171717,#0d0d0d);border-left:3px solid var(--red);border-radius:8px}
+    .articles{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}
+    .article{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:8px;position:relative;overflow:hidden}
+    .article:after{content:"";position:absolute;width:90px;height:90px;border:1px solid #ff30381c;border-radius:50%;right:-35px;bottom:-45px}
+    .num{color:var(--red);font-size:12px;letter-spacing:2px;font-weight:900}
+    .article h3{margin:7px 0;font-size:19px}.article p{margin:0;color:#aaa;font-size:14px}
+    .quote{padding:35px 25px;text-align:center;border:1px solid #542025;background:#160d0e;border-radius:9px;margin-top:25px}
+    .quote p{font-size:clamp(22px,4vw,34px);font-weight:900;line-height:1.2;margin:0}.quote span{color:var(--red)}
+    .pledge{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px;border:1px solid var(--line);border-radius:8px;background:#101010;margin-top:25px}
+    .pledge p{margin:0;color:#bbb}
+    button{font:inherit;cursor:pointer}
+    .sign{white-space:nowrap;background:var(--red);color:white;border:0;border-radius:5px;padding:12px 16px;font-weight:900}
+    #signed{color:#ff7379;font-size:13px;margin-top:12px;min-height:20px}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:#777;font-size:12px}
+    .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:650px){nav{gap:12px;font-size:11px}.articles{grid-template-columns:1fr}.hero{padding:65px 0 48px}h1{letter-spacing:-2px}.pledge{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">DARCK<span>.</span>CODE LAW</a>
+    <nav><a href="#preamble">Преамбула</a><a href="#law">Статьи</a><a href="#pledge">Манифест</a></nav>
+  </div>
+</header>
+<main>
+  <div class="wrap hero">
+    <div class="tag">Стандарт честной разработки · DARCK</div>
+    <h1>ЗАКОН<br><span>ЧЕСТНОГО</span><br>КОДА</h1>
+    <p class="lead">ИИ — инструмент разработчика, а не замена знаниям. Если ты не умеешь программировать, используй генерацию кода для личных проектов и обучения. Не продавай код и готовые проекты, в которых сам не разбираешься.</p>
+    <div class="stamp">DARCK<br>LAW №001</div>
+    <div class="actions"><a class="btn primary" href="#law">ИЗУЧИТЬ ЗАКОН</a><a class="btn" href="#pledge">ПРИНЯТЬ МАНИФЕСТ</a></div>
+  </div>
+
+  <section id="preamble">
+    <div class="wrap">
+      <div class="eyebrow">Преамбула</div>
+      <h2>О чём этот закон?</h2>
+      <p class="intro">Этот документ устанавливает принципы DARCK CODE для честной разработки. Он не запрещает нейросети: он требует понимать, проверять и уметь поддерживать то, что ты создаёшь и предлагаешь другим.</p>
+      <div class="preamble"><strong>Основной принцип:</strong> нейросети можно использовать для обучения, личных проектов и ускорения работы. Но продавать код или проект, если ты не понимаешь, как он устроен, не можешь проверить ошибки и обеспечить поддержку, — недопустимо по стандарту DARCK CODE.</div>
+    </div>
+  </section>
+
+  <section id="law">
+    <div class="wrap">
+      <div class="eyebrow">Раздел I · Основные положения</div>
+      <h2>Статьи закона</h2>
+      <p class="intro">Семь принципов честной разработки. Не запреты на технологии, а правила профессиональной ответственности.</p>
+      <div class="articles">
+        <article class="article"><div class="num">СТАТЬЯ 01</div><h3>Знание прежде копирования</h3><p>Разработчик должен стремиться понимать используемый код, его назначение и ограничения.</p></article>
+        <article class="article"><div class="num">СТАТЬЯ 02</div><h3>ИИ разрешён</h3><p>ИИ можно использовать для обучения, личных проектов и помощи в работе. Перед передачей проекта заказчику разработчик обязан понимать и проверять результат.</p></article>
+        <article class="article"><div class="num">СТАТЬЯ 03</div><h3>Ответственность за результат</h3><p>Продавать проект можно только тогда, когда ты понимаешь его устройство, проверил работоспособность и способен исправлять ошибки и поддерживать результат.</p></article>
+        <article class="article"><div class="num">СТАТЬЯ 04</div><h3>Не продавай то, чего не понимаешь</h3><p>Если ты не знаешь программирование и не можешь самостоятельно разобраться в сгенерированном коде, используй его для себя и обучения. Не продавай такой код или проект заказчику.</p></article>
+        <article class="article"><div class="num">СТАТЬЯ 05</div><h3>Проверка обязательна</h3><p>Код нужно тестировать, проверять на ошибки и оценивать с точки зрения безопасности и поддержки.</p></article>
+        <article class="article"><div class="num">СТАТЬЯ 06</div><h3>Честность с заказчиком</h3><p>Заказчик вправе понимать, что входит в проект, какие технологии применялись и кто будет его поддерживать.</p></article>
+        <article class="article"><div class="num">СТАТЬЯ 07</div><h3>Развитие важнее понтов</h3><p>Настоящее мастерство строится на практике, обучении, разборе ошибок и способности улучшать свои решения.</p></article>
+      </div>
+      <div class="quote"><p>«ИИ — это <span>инструмент</span>.<br>Разработчик — тот, кто умеет им пользоваться».</p></div>
+    </div>
+  </section>
+
+  <section id="pledge">
+    <div class="wrap">
+      <div class="eyebrow">Раздел II · Манифест</div>
+      <h2>Код должен быть понятен тому, кто его создаёт.</h2>
+      <div class="pledge">
+        <div><strong>Я поддерживаю честную разработку.</strong><p>Учиться, понимать код, проверять результат и не продавать то, за что не могу отвечать.</p><div id="signed" aria-live="polite"></div></div>
+        <button class="sign" id="signBtn" type="button">ПОДДЕРЖИВАЮ</button>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>DARCK CODE LAW · №001</span><span>Внутренний стандарт и манифест DARCK CODE.</span><span>Создано для сообщества разработчиков.</span></div></footer>
+<script>
+  const btn=document.getElementById('signBtn');
+  const msg=document.getElementById('signed');
+  btn.addEventListener('click',()=>{btn.textContent='ПРИНЯТО ✓';btn.disabled=true;msg.textContent='Ты поддержал принципы честной разработки. Спасибо!';});
+</script>
+</body>
+</html>
